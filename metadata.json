@@ -1,0 +1,6 @@
+{
+  "name": "Goiás Assistência - Manutenção Residencial & Linha Branca de Alto Padrão",
+  "description": "Assistência técnica executiva em geladeiras, ar-condicionado e pequenos reparos residenciais para classes A e B em Goiânia, Anápolis e região metropolitana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

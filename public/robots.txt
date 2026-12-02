@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://goiasassistencia.com.br/sitemap.xml
